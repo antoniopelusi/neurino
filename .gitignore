@@ -1,0 +1,8 @@
+.venv/
+
+build/
+bin/
+
+datasets/
+
+.DS_Store
